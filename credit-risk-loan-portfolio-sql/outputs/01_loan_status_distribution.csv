@@ -1,0 +1,7 @@
+loan_status,total_loans
+Current,9375
+Fully Paid,447
+In Grace Period,67
+Late (31-120 days),66
+Late (16-30 days),38
+Charged Off,7

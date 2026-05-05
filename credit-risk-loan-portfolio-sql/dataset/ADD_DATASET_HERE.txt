@@ -1,0 +1,4 @@
+Place the dataset CSV file here if you want to upload it:
+loans_full_schema.csv
+
+For GitHub, you can either upload the CSV or simply keep the dataset source link in dataset_source.txt.

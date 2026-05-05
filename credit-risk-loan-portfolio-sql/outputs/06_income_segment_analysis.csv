@@ -1,0 +1,4 @@
+income_segment,total_loans,total_loan_amount,avg_annual_income,avg_loan_amount,avg_dti,avg_interest_rate,charged_off_loans,charged_off_rate_pct,at_risk_loans,at_risk_rate_pct
+Low Income,1745,18723950.00,28571.31,10730.06,24.71,13.41,1,0.06,38,2.18
+High Income,3423,73928400.00,133120.93,21597.55,16.17,11.74,2,0.06,67,1.96
+Middle Income,4832,70966875.00,59331.87,14686.85,19.48,12.86,4,0.08,73,1.51

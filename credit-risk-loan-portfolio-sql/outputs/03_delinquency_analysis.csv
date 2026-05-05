@@ -1,0 +1,2 @@
+total_loans,charged_off_loans,charged_off_rate_pct,late_loans,delinquency_rate_pct,at_risk_loans,at_risk_rate_pct
+10000,7,0.07,104,1.04,178,1.78

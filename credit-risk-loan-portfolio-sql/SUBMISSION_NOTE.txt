@@ -1,0 +1,7 @@
+Project: Credit Risk & Loan Portfolio Analysis using SQL
+Author: Nikhil Singh
+
+This folder is ready to upload to GitHub.
+Recommended repo name: credit-risk-loan-portfolio-sql
+
+Upload everything inside this folder to GitHub.

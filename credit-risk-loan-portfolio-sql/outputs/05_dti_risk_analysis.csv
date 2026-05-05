@@ -1,0 +1,4 @@
+dti_segment,total_loans,total_loan_amount,avg_dti,avg_interest_rate,charged_off_loans,charged_off_rate_pct,at_risk_loans,at_risk_rate_pct
+Low DTI,2141,34463825.00,5.95,11.21,2,0.09,53,2.48
+High DTI,2494,42072075.00,35.11,13.89,2,0.08,47,1.88
+Medium DTI,5365,87083325.00,17.21,12.23,3,0.06,78,1.45
